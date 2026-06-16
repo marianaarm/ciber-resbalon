@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>El Resbalón Ciber</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logoTexto">
+EL RESBALÓN CIBER
+</div>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+
+<a href="productos.html">Productos</a>
+
+<a href="servicios.html">Servicios</a>
+
+<a href="direccion.html">Dirección</a>
+
+
+</nav>
+
+<button class="btn switch" onclick="tema()">
+🌙
+</button>
+
+</header>
+
+<div class="hero">
+
+<div class="heroTexto">
+
+<h1>
+Tecnología rápida y moderna
+</h1>
+
+<p>
+Todo lo que necesitas en un solo lugar: internet, impresiones, escaneos, recargas y productos tecnológicos.
+</p>
+
+<a href="servicios.html">
+
+<button class="btn">
+Conocer más
+</button>
+
+</a>
+
+</div>
+
+<img src="logo.jpg" class="logo">
+
+</div>
+
+<footer>
+
+El Resbalón Ciber ©2026
+
+</footer>
+
+<script>
+
+function tema(){
+
+document.body.classList.toggle("light")
+
+if(document.body.classList.contains("light")){
+localStorage.setItem("tema","light")
+}else{
+localStorage.setItem("tema","dark")
+}
+
+}
+
+window.onload = function(){
+
+let temaGuardado = localStorage.getItem("tema")
+
+if(temaGuardado == "light"){
+document.body.classList.add("light")
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
